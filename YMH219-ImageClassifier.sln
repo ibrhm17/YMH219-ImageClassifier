@@ -7,6 +7,8 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{CD53FF12-8EA
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImageClassifier.Core", "src\ImageClassifier.Core\ImageClassifier.Core.csproj", "{CB90488B-8360-48D1-A729-2B584D1E308E}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImageClassifier.Train", "src\ImageClassifier.Train\ImageClassifier.Train.csproj", "{05C579F6-68F7-4635-A6CB-CA8A379EE610}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -20,8 +22,13 @@ Global
 		{CB90488B-8360-48D1-A729-2B584D1E308E}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{CB90488B-8360-48D1-A729-2B584D1E308E}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{CB90488B-8360-48D1-A729-2B584D1E308E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{05C579F6-68F7-4635-A6CB-CA8A379EE610}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{05C579F6-68F7-4635-A6CB-CA8A379EE610}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{05C579F6-68F7-4635-A6CB-CA8A379EE610}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{05C579F6-68F7-4635-A6CB-CA8A379EE610}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{CB90488B-8360-48D1-A729-2B584D1E308E} = {CD53FF12-8EA3-479F-993B-F70104097E7C}
+		{05C579F6-68F7-4635-A6CB-CA8A379EE610} = {CD53FF12-8EA3-479F-993B-F70104097E7C}
 	EndGlobalSection
 EndGlobal
