@@ -44,7 +44,16 @@ try
 
     string output = Path.GetFullPath(modelPath);
     Directory.CreateDirectory(Path.GetDirectoryName(output)!);
-    ml.Model.Save(model, trainingView.Schema, output);
+    string temporaryModel = output + "." + Guid.NewGuid().ToString("N") + ".tmp";
+    try
+    {
+        ml.Model.Save(model, trainingView.Schema, temporaryModel);
+        File.Move(temporaryModel, output, overwrite: true);
+    }
+    finally
+    {
+        File.Delete(temporaryModel);
+    }
 
     Console.WriteLine($"Ortam: CPU | Sınıf: {labels.Count} | Eğitim: {training.Count} | Test: {testing.Count}");
     Console.WriteLine(FormattableString.Invariant($"Mikro doğruluk: {metrics.MicroAccuracy:P2}"));

@@ -316,7 +316,7 @@ internal sealed class ClassifierForm : Form
         label.AutoEllipsis = true;
     }
 
-    private static string FormatProbability(float value) => value.ToString("P1", Turkish);
+    private static string FormatProbability(float value) => value.ToString("P3", Turkish);
 
     protected override void Dispose(bool disposing)
     {
