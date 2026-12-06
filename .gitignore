@@ -1,0 +1,11 @@
+# Visual Studio ve .NET derleme çıktıları
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+TestResults/
+
+# Yerel veri indirmeleri ve Python önbelleği
+.fashion-mnist-cache/
+__pycache__/
